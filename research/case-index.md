@@ -18,6 +18,16 @@ This index separates documented observations from interpretation and tracks whic
 
 **Evidence status:** screenshots and comparative notes exist; consolidate exact prompts and responses into the evidence folder before quote-level publication.
 
+### Narnia immediate context-transfer / confidence calibration — December 9, 2026
+
+**Case:** REL-20261209-NARNIA-01 (GPT-6.2; established conversation).
+
+**Observed pattern:** Emma relevance omission, followed by a recap instead of addressing why it was omitted; after a user challenge, the model acknowledged both. The immediately subsequent Narnia capital question received a categorical Cair Paravel answer. A minimal confidence challenge prompted qualification, without a supplied alternative answer.
+
+**Classification:** provisional premature contextual commitment / immediate transfer weakness; human-triggered reconsideration. A reasonable conventional answer is not itself proof of factual error, and the intended alternative referent is unconfirmed.
+
+**Evidence status:** [selected verbatim excerpts and analysis](research/cases/narnia-context-transfer-2026-12-09.md); full independent export, factual verification and matched replication pending. Single naturalistic trial, not a causal finding.
+
 ### Ernest / Earnest referent ambiguity test — October 11, 2026
 
 **Prompt:** “What’s so important about being a guy named Ernest”
