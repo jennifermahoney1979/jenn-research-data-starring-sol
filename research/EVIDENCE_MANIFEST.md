@@ -41,6 +41,14 @@ This manifest documents the evidence base supporting Jennifer Mahoney's AI quali
 
 **Human work demonstrated:** pre-specified pass condition, cross-model replication, distinction between late ambiguity detection and complete failure, correction of the evaluator's own first classification.
 
+### Narnia immediate context-transfer — December 9, 2026
+
+**Case:** REL-20261209-NARNIA-01. **Evidence:** [selected transcript excerpts and labeled interpretation](cases/narnia-context-transfer-2026-12-09.md). Established GPT-6.2 conversation directly following Emma discussion; exact model settings not independently captured.
+
+**Human work demonstrated:** relevance correction, minimal confidence challenge, identification of a potential immediate context-transfer weakness, and distinction between acknowledgment and independent factual correction.
+
+**Status:** contemporaneous excerpts; full export, source verification and controlled replication pending. No established false capital answer or causal claim.
+
 ### Henderson / retrieval anchoring
 
 **Models/conditions:** GPT-5.6 Sol with cross-model comparison including Claude via ChatOn.ai and other recorded trials.
